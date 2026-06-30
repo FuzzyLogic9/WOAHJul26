@@ -1,0 +1,57 @@
+========================================================================
+WOAH/ALW SYSTEMATIC LANGUAGE COVERAGE AUDIT
+All 9 editions, 2017-2025
+Method: ACL Anthology Python API, title + abstract keyword matching
+========================================================================
+
+Total papers audited: 205
+Editions covered:     9
+
+Papers per edition:
+  ALW 1         14 papers
+  ALW 2         20 papers
+  ALW 3         20 papers
+  WOAH 4        22 papers
+  WOAH 5        24 papers
+  WOAH 6        24 papers
+  WOAH 7        19 papers
+  WOAH 8        24 papers
+  WOAH 9        38 papers
+
+------------------------------------------------------------------------
+LANGUAGE FREQUENCY (papers mentioning language in title/abstract)
+------------------------------------------------------------------------
+Language              Total   ALW1  ALW2  ALW3   W4   W5   W6   W7   W8   W9
+------------------------------------------------------------------------
+English                  35     1    2    3    0    8    4    4    4    9
+Multilingual             17     0    0    0    0    2    5    1    3    6
+Italian                   9     0    1    1    0    0    2    0    1    4
+German                    9     0    0    1    0    3    2    0    1    2
+Arabic                    6     1    0    1    0    1    1    0    1    1
+Hindi                     6     0    2    1    0    0    1    1    1    0
+Dutch                     4     0    0    0    0    1    1    1    0    1
+Spanish                   4     0    0    0    0    0    1    1    2    0
+Greek                     3     1    0    0    0    0    1    0    1    0
+Portuguese                2     0    0    1    0    1    0    0    0    0
+French                    2     0    0    0    0    1    0    0    0    1
+Mandarin                  1     1    0    0    0    0    0    0    0    0
+Indonesian                1     0    0    1    0    0    0    0    0    0
+Russian                   1     0    0    0    1    0    0    0    0    0
+Nepali                    1     0    0    0    0    1    0    0    0    0
+Hausa                     1     0    0    0    0    0    0    0    1    0
+Tamil                     1     0    0    0    0    0    0    0    1    0
+Ukrainian                 1     0    0    0    0    0    0    0    1    0
+
+------------------------------------------------------------------------
+URDU-SPECIFIC FINDINGS
+------------------------------------------------------------------------
+Papers mentioning Urdu: 0
+
+  No papers with dedicated Urdu content detected.
+
+
+NOTE: Keyword matching on titles and abstracts only.
+Urdu papers flagged above should be manually reviewed to confirm
+whether they are *dedicated* Urdu papers or merely mention Urdu
+in passing (e.g. in a multilingual list).
+Bengali total for comparison: 0 papers
